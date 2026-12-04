@@ -13,11 +13,11 @@ This Flask app Fetches Live HTML From GitHub and Serves It In The Browser.
 
 ## Live Site
 
-https://thearsu.github.io/sso
+https://3455795.github.io/sso
 
 ## Live Preview
 
-<a href="https://thearsu.github.io/sso/" target="_blank">
+<a href="https://3455795.github.io/sso/" target="_blank">
   <img src="https://image.thum.io/get/width/1200/crop/800/maxAge/0/https://killersharmabot.github.io/sso/?utm_source=chatgpt.com" alt="Live Preview" width="100%">
 </a>
 
@@ -27,7 +27,7 @@ https://thearsu.github.io/sso
 
 ```bash
 pkg install git
-git clone https://github.com/thearsu/sso.git
+git clone https://github.com/3455795/sso.git
 cd sso
 ```
 
